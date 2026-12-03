@@ -34,8 +34,7 @@ GSP Store aims to analyze its **2025 annual sales performance** to better unders
 * Channel & Regional Revenue Contribution
 
 ### **Tools Used**
-* **Microsoft Excel   Data cleaning, manipulation, and exploratory queries.
-* Microsoft Excel ** Interactive dashboard creation and visual trend analysis.
+* Used Microsoft Excel for Data cleaning, manipulation, and exploratory queries and created Interactive dashboard and visual , trend analysis.
 
 ---
 
