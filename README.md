@@ -19,6 +19,7 @@ GSP Store aims to analyze its **2025 annual sales performance** to better unders
 ---
 
 ## 🛠️ Overview, Process & Tools Used
+### The goal of this project is to analyse the 2025 annual sales data for GSP store to understand customer purchasing behavior, evaluate sales channel performance, and identify key revenue drivers, these insights will help the store optimise inventory target high performing states, and improve overall sales strategy for the upcoming year
 
 ### **Analysis Process**
 * **Data Collection & Cleaning.** Extracted raw 2025 transaction data, removed duplicates, standardized text formats (e.g., state names, gender labels), and handled null values.
