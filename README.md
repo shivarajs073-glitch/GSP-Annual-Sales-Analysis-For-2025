@@ -53,6 +53,8 @@ GSP Store aims to analyze its **2025 annual sales performance** to better unders
 
 To maximize revenue and customer acquisition in **2026**, GSP Store should align its marketing and inventory strategies with its highest-converting segments:
 
+https://github.com/shivarajs073-glitch/GSP-Annual-Sales-Analysis-For-2025/blob/main/GSP%20Dashboard.png
+
 1. **Demographic & Product Targeting.** Expand inventory and ad spend around **women's apparel and lifestyle items**, specifically tailored to **adult women aged 26–39**.
 2. **Geographic Focus.** Concentrate promotional budgets on top-performing states—**Maharashtra, Karnataka, and Uttar Pradesh**—where brand traction is already strongest.
 3. **Channel & Promotional Strategy.** Roll out targeted **gift coupons, seasonal discounts, and bundle offers** across primary marketplaces, specifically focusing on **Amazon, Myntra, and Flipkart**, with a major campaign push leading into **Q1 (March)** to capitalize on peak buying trends.
