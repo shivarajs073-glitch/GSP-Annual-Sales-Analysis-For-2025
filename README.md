@@ -2,7 +2,7 @@
 # 📊 GSP Store: 2025 Annual Sales Report & 2026 Growth Strategy
 
 ## 🎯 Objective
-GSP Store aims to analyze its **2025 annual sales performance** to better understand customer behavior, identify top-performing markets and channels, and implement data-driven strategies to drive higher revenue in **2026**.
+GSP Store aims to analyse its **2025 annual sales performance** to better understand customer behavior, identify top-performing markets and channels, and implement data-driven strategies to drive higher revenue in **2026**.
 
 ---
 
@@ -10,7 +10,7 @@ GSP Store aims to analyze its **2025 annual sales performance** to better unders
 1. How do overall **Sales** compare against **Orders**?
 2. Which **month** generated the highest sales and order volume?
 3. Who purchased more: **Men vs. Women**?
-4. What is the breakdown of different **Order Statuses**?
+4. What is the breakdown of different **Order Status**?
 5. Which are the **Top 5 States** by sales volume?
 6. What is the relationship between **Age and Gender** based on order count?
 7. Which **sales channel** contributes the most to total revenue?
